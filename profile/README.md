@@ -1,5 +1,10 @@
 # HC600S / SP-HC600S — LineageOS 18.1 port (unofficial)
 
+<img width="382" alt="image" align=right src="https://github.com/user-attachments/assets/db697b7a-aabc-4832-b858-2ab433c6a235" />
+
+> [!tip]
+> Docs: https://www.sunpn.cn/static/upload/file/20240111/1704933243934164.pdf
+
 Independent community project porting **LineageOS 18.1 (Android 11)** to
 the **HC600S** 4.0-inch MT6762 industrial handheld (Sunpn / 讯鹏科技
 catalogue name: **SP-HC600S**), keeping the stock vendor partition.
